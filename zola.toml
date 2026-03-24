@@ -14,4 +14,9 @@ build_search_index = true
 theme = "catppuccin-mocha"
 
 [extra]
-# Put all your custom variables here
+juice_logo_name = "Glommio"
+juice_extra_menu = [
+    { title = "GitHub", link = "https://github.com/glommio/glommio" },
+    { title = "Zulip", link = "https://glommio.zulipchat.com/" }
+]
+repository_url = "https://github.com/glommio/glommio"
