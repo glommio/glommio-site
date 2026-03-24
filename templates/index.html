@@ -1,0 +1,31 @@
+{% extends "juice/templates/index.html" %}
+
+{% block hero %}
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+<section class="text-center">
+    <h1 class="heading-text" style="font-size: 50px">
+        Thread-per-Core Async Rust Made Simple
+    </h1>
+    <h3 class="title-text">
+        Cooperative thread-per-core framework for Rust & Linux based on <strong>io_uring</strong>
+    </h3>
+    <div>
+        <a class="github-button" href="https://github.com/glommio/glommio" data-size="large" data-show-count="true" aria-label="Star glommio/glommio on GitHub">Star</a>
+        <a class="github-button" href="https://github.com/glommio/glommio/fork" data-size="large" data-show-count="true" aria-label="Fork glommio/glommio on GitHub">Fork</a>
+    </div>
+    <div style="margin-top: 2rem;">
+        <a href="/learn" class="heading-text" style="font-size: 1.2rem; color: var(--primary-link-color);">Get Started →</a>
+    </div>
+</section>
+<style>
+    .hero section {
+        padding: 0 5rem;
+    }
+
+    @media screen and (max-width: 768px) {
+        .hero section {
+            padding: 0 2rem;
+        }
+    }
+</style>
+{% endblock hero %}
