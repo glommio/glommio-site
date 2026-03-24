@@ -15,6 +15,7 @@ theme = "catppuccin-mocha"
 
 [extra]
 juice_logo_name = "Glommio"
+juice_logo_path = "juice.svg"
 juice_extra_menu = [
     { title = "GitHub", link = "https://github.com/glommio/glommio" },
     { title = "Zulip", link = "https://glommio.zulipchat.com/" }
